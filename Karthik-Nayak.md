@@ -2,6 +2,7 @@
 
 | Document                 | Word Count    |
 | -------------            | ------------- |
+| Developer Notes          | 47            |
 | Meeting #1 minutes       | 132           |
 | Planning and Estimating  | 150           |
 | Project Planning         | 1500          |
