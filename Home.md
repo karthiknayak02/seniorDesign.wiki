@@ -1,7 +1,7 @@
 # Completed Tasks
 - Met with the customer (Hakim Sultanov) 
-- Use case modeling assignment
-- Project Planning assignment
+- Use case modeling
+- Project Planning
 
 # Current Task - In Progress
 - Designing UI in .NET 
