@@ -1,7 +1,5 @@
 # Deavin Hester Developer Notes
 
-# Joshua Steinbach Developer Notes
-
 | Document                 | Word Count    |
 | -------------            | ------------- |
 | Github Wiki              | update as you go            |
