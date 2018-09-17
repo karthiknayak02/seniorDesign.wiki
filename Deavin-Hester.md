@@ -1,10 +1,11 @@
 # Developer Notes
 
-| Document                 | Word Count    |
-| -------------            | ------------- |
-| Github Wiki              | update as you go            |
-| Developer Notes          | update as you go            |
-| Use Case Modeling        | 341           |
-| Planning and Estimating  | 150           |
-| Project Planning         | enter         |
-| Metrics                  | 25            | |
+| Document                      | Word Count    |
+| -------------                 | ------------- |
+| Github Wiki                   | update        |
+| Developer Notes               | update        |
+| Resume                        | 341           |
+| Use Case Modeling             | 348           |
+| Planning and Estimating       | 156           |
+| Project Planning Requirements | 741           |
+| Metrics                       | 26            | 
