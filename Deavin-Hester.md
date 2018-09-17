@@ -1,4 +1,4 @@
-# Deavin Hester Developer Notes
+# Developer Notes
 
 | Document                 | Word Count    |
 | -------------            | ------------- |
