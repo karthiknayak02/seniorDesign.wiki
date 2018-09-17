@@ -1,4 +1,4 @@
-# Joshua Steinbach Developer Notes
+# Developer Notes
 
 | Document                 | Word Count    |
 | -------------            | ------------- |
