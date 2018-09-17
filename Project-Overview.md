@@ -1,5 +1,5 @@
 # Completed Tasks
-- Met with the customer (Hakim Sultanov) 
+- Met with the stakeholder (Hakim Sultanov) 
 - Use case modeling
 - Project Planning
 
