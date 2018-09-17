@@ -1,12 +1,12 @@
 # Completed Tasks
-Met with the customer (Hakim Sultanov) 
-Use case modeling assignment
-Project Planning assignment
+- Met with the customer (Hakim Sultanov) 
+- Use case modeling assignment
+- Project Planning assignment
 
 # Current Task - In Progress
-Designing UI in .NET 
-Read in the config file
-Get images from a directory
+- Designing UI in .NET 
+- Read in the config file
+- Get images from a directory
 
 # Planned Tasks
 - Get images from vision systems 
