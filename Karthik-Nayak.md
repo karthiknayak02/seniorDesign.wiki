@@ -9,6 +9,7 @@
 
 
 
-- Created githib repo and laid out interation statergy and code review format 
+- Created GitHub repo and laid out iteration strategy and code review format 
 - Met with stakeholder and recorded meeting minutes 
-- Did some reseach on application implimentation and pushed initial commit of .NET UI project
+- Did some research on application implementation and pushed the initial commit of .NET UI project
+- Wrote out initial Github Wiki (Project Overview Page)
