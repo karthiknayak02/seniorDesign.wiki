@@ -1,1 +1,17 @@
-Welcome to the seniorDesign wiki!
+# Completed Tasks
+Met with the customer (Hakim Sultanov) 
+Use case modeling assignment
+Project Planning assignment
+
+# Current Task - In Progress
+Designing UI in .NET 
+Read in the config file
+Get images from a directory
+
+# Planned Tasks
+Get images from vision systems 
+Process images using OpenCV
+Process images using Halcon
+Display/Store processed picture 
+Output controls signal
+
