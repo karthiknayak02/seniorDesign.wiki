@@ -9,3 +9,5 @@
 | Planning and Estimating       | 156           |
 | Project Planning Requirements | 741           |
 | Metrics                       | 26            | 
+| **Total**                     | 952           |
+
