@@ -16,7 +16,13 @@
 
 `*` subject to change 
 
-- Created GitHub repo and laid out iteration strategy and code review format 
+- Created GitHub repo 
+- Laid out agile iteration strategy and code review format 
 - Met with stakeholder and recorded meeting minutes 
 - Did some research on application implementation and pushed the initial commit of .NET UI project
 - Wrote out initial Github Wiki (Project Overview Page)
+- Worked on project planning
+- Tried to install HALCON machine vision software on Mac and Windows
+- Worked on openCV to read images and detect shapes 
+- Worked on software architecture assignment and oral presentation
+- .NET / C# coding 
