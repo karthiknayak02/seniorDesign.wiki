@@ -1,13 +1,18 @@
 # Developer Notes
 
-| Document                 | Word Count    |
-| -------------            | ------------- |
-| Github Wiki              | 53            |
-| Developer Notes          | 47            |
-| Meeting #1 minutes       | 132           |
-| Planning and Estimating  | 150           |
-| Project Planning         | 1500          |
-| Metrics                  | 25            |
+| Document                        | Word Count    |
+| -------------                   | ------------- |
+| Github Wiki                     | 53            |
+| Developer Notes                 | 47            |
+| Meeting #1 minutes              | 132           |
+| Planning and Estimating         | 150           |
+| Project Planning                | 1500          |
+| Project Planning - Metrics      | 25            |
+| Software Architecture - Testing | 405           |
+| Software Architecture - Review  | 100           |
+| Software Architecture - Metrics | 265           |
+| Oral Presentation 1             | 175           |
+| Total                           | x             |
 
 
 - Created GitHub repo and laid out iteration strategy and code review format 
