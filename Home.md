@@ -1,5 +1,4 @@
-### Note 
-- Individual word counts are on each corresponding team member's page 
+**Note** Individual word counts are on each corresponding team member's page 
 
 # Completed Tasks
 - Met with the stakeholder (Hakim Sultanov) 
