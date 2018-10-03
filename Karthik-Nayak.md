@@ -14,7 +14,7 @@
 | Oral Presentation 1             | 175           |
 | **Total**                       | **2852**      |
 
-- `*` subject to change 
+`*` subject to change 
 
 - Created GitHub repo and laid out iteration strategy and code review format 
 - Met with stakeholder and recorded meeting minutes 
