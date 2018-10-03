@@ -2,8 +2,8 @@
 
 | Document                        | Word Count    |
 | -------------                   | ------------- |
-| Github Wiki                     | 53            |
-| Developer Notes                 | 47            |
+| Github Wiki                     | 53*            |
+| Developer Notes                 | 47*            |
 | Meeting #1 minutes              | 132           |
 | Planning and Estimating         | 150           |
 | Project Planning                | 1500          |
@@ -14,6 +14,7 @@
 | Oral Presentation 1             | 175           |
 | **Total**                       | **2852**      |
 
+- * subject to change 
 
 - Created GitHub repo and laid out iteration strategy and code review format 
 - Met with stakeholder and recorded meeting minutes 
