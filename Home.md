@@ -2,6 +2,7 @@
 - Met with the stakeholder (Hakim Sultanov) 
 - Use case modeling
 - Project Planning
+- Architecture Assignment and Oral Presentation 
 
 # Current Task - In Progress
 - Designing UI in .NET 
