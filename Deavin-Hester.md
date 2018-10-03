@@ -10,7 +10,7 @@
 | Project Planning Requirements | 741           |
 | Metrics (Project Planning)    | 26            | 
 | **Total**                     | 2123          |
-
+  
 
 - Laid out agile iteration strategy
 - Met with stakeholder
