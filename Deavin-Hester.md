@@ -2,13 +2,23 @@
 
 | Document                      | Word Count    |
 | -------------                 | ------------- |
-| Github Wiki                   | update        |
+| Github Wiki                   | 20            |
 | Developer Notes               | update        |
 | Resume                        | 341           |
 | Use Case Modeling             | 348           |
 | Planning and Estimating       | 156           |
 | Project Planning Requirements | 741           |
-| Metrics                       | 26            | 
-| **Total**                     | 952           |
+| Metrics (Project Planning)    | 26            | 
+| **Total**                     | 2123          |
 
+
+- Laid out agile iteration strategy
+- Met with stakeholder
+- Did some research on application implementation
+- Wrote out initial Github Wiki (Project Overview Page)
+- Worked on project planning
+- Developed UI and ability to read config file (.NET C#)
+- Tried to install HALCON machine vision software on Mac and Windows
+- Research about .dll file format to modularize job processes in future
+- Worked on software architecture assignment and oral presentation
 
