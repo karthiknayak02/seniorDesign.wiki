@@ -12,7 +12,7 @@
 | Software Architecture - Review  | 100           |
 | Software Architecture - Metrics | 265           |
 | Oral Presentation 1             | 175           |
-| Total                           | x             |
+**| Total                           | 2852          |**
 
 
 - Created GitHub repo and laid out iteration strategy and code review format 
