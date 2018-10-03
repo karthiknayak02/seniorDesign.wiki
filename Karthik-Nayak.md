@@ -23,6 +23,7 @@
 - Wrote out initial Github Wiki (Project Overview Page)
 - Worked on project planning
 - Tried to install HALCON machine vision software on Mac and Windows
+- Created Issue #1 to work on
 - Worked on openCV to read images and detect shapes 
 - Worked on software architecture assignment and oral presentation
 - .NET / C# coding 
