@@ -8,3 +8,6 @@
 | Software Architecture - Detailed Design | x           |
 | Oral Presentation 1             | x           |
 | **Total**                       | **x**      |
+
+- 
+- Contacted Stakeholder for the twist
