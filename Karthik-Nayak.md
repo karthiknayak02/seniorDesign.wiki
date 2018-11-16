@@ -12,6 +12,7 @@
 | Software Architecture - Review  | 100           |
 | Software Architecture - Metrics | 265           |
 | Oral Presentation 1             | 175           |
+| Coding Assignment               | 1937          |
 | **Total**                       | **2852**      |
 
 `*` subject to change 
