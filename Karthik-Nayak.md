@@ -12,7 +12,8 @@
 | Software Architecture - Metrics | 265           |
 | Oral Presentation 1             | 175           |
 | Coding Assignment               | 1937          |
-| **Total**                       | **4896**      |
+| Oral Presentation 2             | 88            |
+| **Total**                       | **4984**      |
 
 `*` subject to change 
 
