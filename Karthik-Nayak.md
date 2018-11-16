@@ -29,7 +29,7 @@
 - Worked on software architecture assignment and oral presentation
 - .NET / C# coding 
 - python OpenCV coding 
-- designed initial XML configuration file 
+- Designed initial XML configuration file 
 - Helped team with critical logic decisions 
 - Worked on coding assignment and oral presentation
 - Performed code reviews on existing code
