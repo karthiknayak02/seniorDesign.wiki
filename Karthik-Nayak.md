@@ -2,8 +2,7 @@
 
 | Document                        | Word Count    |
 | -------------                   | ------------- |
-| Github Wiki                     | 53*            |
-| Developer Notes                 | 47*            |
+| Github Wiki                     | 160           |
 | Meeting #1 minutes              | 132           |
 | Planning and Estimating         | 150           |
 | Project Planning                | 1500          |
@@ -13,7 +12,7 @@
 | Software Architecture - Metrics | 265           |
 | Oral Presentation 1             | 175           |
 | Coding Assignment               | 1937          |
-| **Total**                       | **4789**      |
+| **Total**                       | **4896**      |
 
 `*` subject to change 
 
@@ -28,3 +27,8 @@
 - Worked on openCV to read images and detect shapes 
 - Worked on software architecture assignment and oral presentation
 - .NET / C# coding 
+- python OpenCV coding 
+- designed initial XML configuration file 
+- helped team with critical logic decisions 
+- Worked on coding assignment and oral presentation
+- Performed code reviews on existing code
