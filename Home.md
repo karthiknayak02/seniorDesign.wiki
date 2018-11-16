@@ -5,16 +5,17 @@
 - Use case modeling
 - Project Planning
 - Architecture Assignment and Oral Presentation 
-
-# Current Task - In Progress
 - Designing UI in .NET 
 - Read in the config file
 - Get images from a directory
+- Process images using OpenCV
+- Display/Store processed picture 
+
+# Current Task - In Progress
+- Complete Code Review and fix defects 
+- Get images from vision systems 
 
 # Planned Tasks
-- Get images from vision systems 
-- Process images using OpenCV
 - Process images using Halcon
-- Display/Store processed picture 
 - Output controls signal
 
