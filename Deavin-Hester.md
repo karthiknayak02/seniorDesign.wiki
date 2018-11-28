@@ -9,7 +9,8 @@
 | Planning and Estimating       | 156           |
 | Project Planning Requirements | 741           |
 | Metrics (Project Planning)    | 26            | 
-| **Total**                     | 2220          |
+| Coding Assignment             | 863           |
+| **Total**                     | **3083**      |
 
 <br>
 
