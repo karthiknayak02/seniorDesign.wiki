@@ -10,7 +10,8 @@
 | Project Planning Requirements | 741           |
 | Metrics (Project Planning)    | 26            | 
 | Coding Assignment             | 863           |
-| **Total**                     | **3083**      |
+| Maintenance Assignment        | 2438          
+| **Total**                     | **5521**      |
 
 <br>
 
