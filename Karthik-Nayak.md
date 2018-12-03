@@ -31,5 +31,7 @@
 - python OpenCV coding 
 - Designed initial XML configuration file 
 - Helped team with critical logic decisions 
+- Contacted Stakeholder for the twist
 - Worked on coding assignment and oral presentation
 - Performed code reviews on existing code
+- Arranged regular meeting with Deavin
