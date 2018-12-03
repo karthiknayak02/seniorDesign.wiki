@@ -13,7 +13,8 @@
 | Oral Presentation 1             | 175           |
 | Coding Assignment               | 1937          |
 | Oral Presentation 2             | 88            |
-| **Total**                       | **4984**      |
+| Maintenance Assignment          | 333           |
+| **Total**                       | **5317**      |
 
 `*` subject to change 
 
